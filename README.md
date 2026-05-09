@@ -4,14 +4,14 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
-## 📋 Project Overview
+##  Project Overview
 
 This project performs a comprehensive exploratory data analysis (EDA) and preprocessing
 pipeline on the **UCI Chronic Kidney Disease dataset** (400 patients, 24 clinical features).
 The goal is to identify the most discriminating biomarkers for CKD classification and prepare
 a clean, model-ready dataset for downstream machine learning.
 
-## 🎯 Objectives
+##  Objectives
 
 - Import and validate the UCI CKD dataset via the `ucimlrepo` API
 - Identify and handle 1,012 missing values across 24 features
@@ -19,7 +19,7 @@ a clean, model-ready dataset for downstream machine learning.
 - Identify top predictive biomarkers using correlation analysis and mutual information
 - Produce a clean dataset ready for machine learning model development
 
-## 📊 Key Findings
+##  Key Findings
 
 | Metric | CKD Patients | Non-CKD Patients |
 |--------|-------------|-----------------|
@@ -39,7 +39,7 @@ a clean, model-ready dataset for downstream machine learning.
 2. Packed Cell Volume (0.4231)
 3. Red Blood Cell Count (0.4012)
 
-## 🗂️ Dataset
+##  Dataset
 
 - **Source:** [UCI Machine Learning Repository — Chronic Kidney Disease (ID: 336)](https://archive.ics.uci.edu/dataset/336/chronic+kidney+disease)
 - **Records:** 400 patients
@@ -47,7 +47,7 @@ a clean, model-ready dataset for downstream machine learning.
 - **Target:** Binary — `ckd` / `notckd`
 - **Class distribution:** 62.5% CKD, 37.5% Non-CKD
 
-## 🛠️ Methods
+##  Methods
 
 ### Data Cleaning
 - Standardized column names and target labels (handled `ckd\t` encoding artifact)
